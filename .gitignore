@@ -1,0 +1,26 @@
+# Ambientes Virtuais e Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Pastas de entrada e saída
+# Ignora todo o conteúdo dessas pastas para não subir livros ou áudios pro GitHub
+input/*
+output/*
+
+# Permite que as pastas vazias subam pro repositório (via arquivo .gitkeep)
+!input/.gitkeep
+!output/.gitkeep
+
+# Arquivos de mídia e temporários do script
+*.epub
+*.mp3
+*_tmp_audio/
+concat_list_*.txt
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
